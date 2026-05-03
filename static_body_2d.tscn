@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cbe5j7cl7gduy"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_yc5i5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yc5i5"]
+
+[node name="walls" type="StaticBody2D" unique_id=1441994749]
+position = Vector2(-33.99997, -11.000002)
+rotation = 1.5707964
+scale = Vector2(115.45875, 2.6839015)
+physics_material_override = SubResource("PhysicsMaterial_yc5i5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=162645737]
+shape = SubResource("RectangleShape2D_yc5i5")
